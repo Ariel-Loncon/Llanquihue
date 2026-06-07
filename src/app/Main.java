@@ -34,16 +34,16 @@ public class Main {
                     "Los lagos",
                     234);
 
-            RUT rut3 =new RUT("21345987-3");
-            EMAIL email3 = new EMAIL("jose.3@gmail.com");
-            Phone phone3 = new Phone("923452334");
+            RUT rut2 =new RUT("21345987-3");
+            EMAIL email2 = new EMAIL("jose.3@gmail.com");
+            Phone phone2 = new Phone("923452334");
 
 
             Person Person2 = new Person(
                     "Jose",
-                    rut3,
-                    email3,
-                    phone3,
+                    rut2,
+                    email2,
+                    phone2,
                     Address2);
 
         //---DATOS DEL EMPLEADO---
@@ -53,15 +53,15 @@ public class Main {
                     "Los lagos",
                     3949);
 
-            RUT rut2 = new RUT("12345679-K");
-            EMAIL email2 = new EMAIL("ivan@gmail.com");
-            Phone phone2 = new Phone("922222222");
+            RUT rut3 = new RUT("12345679-K");
+            EMAIL email3 = new EMAIL("ivan@gmail.com");
+            Phone phone3 = new Phone("922222222");
 
             Employee Employee1 = new Employee(
                     "Ivan",
-                    rut2,
-                    email2,
-                    phone2,
+                    rut3,
+                    email3,
+                    phone3,
                     Address3,
                     "Guia en terreno");
 
