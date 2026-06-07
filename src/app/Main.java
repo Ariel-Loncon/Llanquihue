@@ -20,9 +20,6 @@ public class Main {
         String name = ScanInput.leerCadena("Ingrese el nombre: ");
         RUT rut1 = ScanInput.leerRUT("Ingrese el RUT (ej: 12345678-9) con o sin puntos: ");
 
-
-
-
             Person Person1 = new Person(
                     name,
                     rut1,
@@ -30,11 +27,31 @@ public class Main {
                     phone1,
                     Address1);
 
+            Address Address2 = new Address(
+                    "San Olivo",
+                    "Llanquihue",
+                    "Los lagos",
+                    234);
+
+            RUT rut3 =new RUT("21345987-3");
+            EMAIL email3 = new EMAIL("jose.3@gmail.com");
+            Phone phone3 = new Phone("923452334");
+
+
+            Person Person2 = new Person(
+                    "Jose",
+                    rut3,
+                    email3,
+                    phone3,
+                    Address2);
+
+
+
         /**
          * Datos del trabajador
          */
 
-        Address Address2 = new Address(
+        Address Address3 = new Address(
                     "las flores",
                     "Llanquihue",
                     "Los lagos",
@@ -49,11 +66,15 @@ public class Main {
                     rut2,
                     email2,
                     phone2,
-                    Address2,
+                    Address3,
                     "Guia en terreno");
 
 
+            System.out.println("---DATOS PRIMER CLIENTE---");
             System.out.println(Person1);
+            System.out.println("---DATOS SEGUNDO CLIENTE---");
+            System.out.println(Person2);
+            System.out.println("---DATOS EMPLEADO---");
             System.out.println(Employee1);
 
         } catch (IllegalArgumentException e) {
