@@ -9,16 +9,17 @@ public class Main {
         Scan ScanInput = new Scan( );
 
     try{
+        //---DATOS DEL PRIMER CLIENTE---
             Address Address1 = new Address(
                     "Santa Emilia",
                     "Santiago",
                     "Metropolitana",
                     7812);
 
-        EMAIL email1 = new EMAIL("asr@gmail.com");
-        Phone phone1 = new Phone("987654321");
-        String name = ScanInput.leerCadena("Ingrese el nombre: ");
-        RUT rut1 = ScanInput.leerRUT("Ingrese el RUT (ej: 12345678-9) con o sin puntos: ");
+            EMAIL email1 = new EMAIL("asr@gmail.com");
+            Phone phone1 = new Phone("987654321");
+            String name = ScanInput.leerCadena("Ingrese el nombre: ");
+            RUT rut1 = ScanInput.leerRUT("Ingrese el RUT (ej: 12345678-9) con o sin puntos: ");
 
             Person Person1 = new Person(
                     name,
@@ -26,7 +27,7 @@ public class Main {
                     email1,
                     phone1,
                     Address1);
-
+        //---DATOS DEL SEGUNDO CLIENTE---
             Address Address2 = new Address(
                     "San Olivo",
                     "Llanquihue",
@@ -45,12 +46,7 @@ public class Main {
                     phone3,
                     Address2);
 
-
-
-        /**
-         * Datos del trabajador
-         */
-
+        //---DATOS DEL EMPLEADO---
         Address Address3 = new Address(
                     "las flores",
                     "Llanquihue",
