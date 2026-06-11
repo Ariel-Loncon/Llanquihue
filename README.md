@@ -1,7 +1,7 @@
 [README_plantilla_EFT.md](https://github.com/user-attachments/files/28673507/README_plantilla_EFT.md)
 
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
-# 🧠 Evaluación Final Transversal – Desarrollo Orientado a Objetos I
+# 🧠 Evaluación Sumativa n°1 – Desarrollo Orientado a Objetos I
 
 ## 👤 Autor del proyecto
 - **Nombre completo:** [Ariel Gustavo Loncon Lefimil]
@@ -37,7 +37,7 @@ Este proyecto consiste en el diseño e implementación de un prototipo inicial d
 ---
 
 
-**Fecha de entrega:** \[08/06/2025]
+**Fecha de entrega:** \[08/06/2026]
 
 ---
 
